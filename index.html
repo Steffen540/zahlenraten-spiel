@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahlen-erraten</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Zahlen raten von Steffen</header>
+
+    <div class="container">
+        <h1 id="headline">Rate die richtige Zahl!</h1>
+        <h2 id="displayTries">Versuche: 0</h2>
+              <form onsubmit="guessTheNumber(); return false;">
+                <input id="myNumber" type="number" required  placeholder="Bitte Zahl eingeben">
+                <button type="submit">Raten!</button>
+              </form>
+
+                <button class="newGame" onclick="resetGame()">Neues Spiel</button>
+               
+    </div>
+
+
+   
+
+
+    <div class="bestList" id="bestList">
+        <h2>Bestenliste</h2>
+
+             <div class="saveArea" id="saveArea">
+
+             <input type="text" id="playerName" placeholder="Dein Name">
+             <button onclick="saveScore()">Speichern</button>
+
+             </div>
+
+        <ol id="scoreList"></ol>
+    </div>
+
+
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
